@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: api
+  datasource:
+    url: jdbc:postgresql://localhost:15432/switchly
+    username: switchly
+    password: switchly
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+switchly:
+  jwt:
+    secret: local-development-secret-change-me-at-least-32-bytes
+    expiry-minutes: 60
